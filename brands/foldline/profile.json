@@ -1,0 +1,58 @@
+{
+  "sample": true,
+  "locales": [
+    "en-SG"
+  ],
+  "approvals": {
+    "identity": "proposed",
+    "copy": "proposed",
+    "assets": "proposed",
+    "privacy": "missing",
+    "destination": "proposed"
+  },
+  "rights": "Original artwork for this fictional brief under the template MIT license. Bundled Fontsource families under OFL.",
+  "privacy": "/privacy/",
+  "name": "Foldline",
+  "path": "established",
+  "positioning": "Operations design for manufacturing teams.",
+  "market": "Asia Pacific",
+  "audience": "Operations directors managing complex production handovers",
+  "voice": "Measured, precise. Name the process and the decision.",
+  "offers": [
+    "Handover assessment",
+    "Process design"
+  ],
+  "differentiators": [
+    "Follow one order across functions",
+    "Test the revised handover with operators"
+  ],
+  "publicContact": {
+    "email": "brief@foldline.example"
+  },
+  "cta": {
+    "action": "consultation",
+    "label": "Request a consultation",
+    "href": "/consultation/"
+  },
+  "style": {
+    "composition": "panorama",
+    "heading": "grotesk",
+    "paper": "#08162D",
+    "ink": "#F1F5FF",
+    "accent": "#A3F1DA",
+    "onAccent": "#08162D",
+    "surface": "#102546",
+    "round": 3
+  },
+  "modules": [
+    "process",
+    "offers"
+  ],
+  "assets": {
+    "logo": "foldline-logo.png",
+    "inverse": "foldline-inverse.png",
+    "touch": "foldline-touch.png",
+    "social": "foldline-social.png",
+    "icon": "foldline-icon.png"
+  }
+}

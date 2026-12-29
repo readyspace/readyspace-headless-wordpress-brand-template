@@ -1,0 +1,133 @@
+[
+  {
+    "kind": "home",
+    "slug": "home",
+    "title": "Bike repairs, right at home.",
+    "intro": "Flat tyre or a chain that won’t stay put? We bring the workshop to your doorstep in East Singapore.",
+    "eyebrow": "Mobile bicycle workshop",
+    "body": [],
+    "sections": [
+      {
+        "type": "offers",
+        "title": "What needs fixing?",
+        "items": [
+          {
+            "title": "A little tune-up",
+            "body": "Give your brakes, gears and chain some attention.",
+            "link": {
+              "label": "Explore tune-ups",
+              "href": "/services/"
+            }
+          },
+          {
+            "title": "A flat tyre",
+            "body": "Find the puncture and get the wheel rolling again.",
+            "link": {
+              "label": "See tyre repairs",
+              "href": "/services/"
+            }
+          },
+          {
+            "title": "A bike in a box",
+            "body": "Get a new bike assembled and adjusted to fit.",
+            "link": {
+              "label": "See assembly",
+              "href": "/services/"
+            }
+          }
+        ]
+      },
+      {
+        "type": "process",
+        "title": "How a visit works",
+        "items": [
+          {
+            "title": "Pick a day",
+            "body": "Tell us where you are and what feels off."
+          },
+          {
+            "title": "Meet downstairs",
+            "body": "Bring your bicycle to a sheltered spot."
+          },
+          {
+            "title": "Take a spin",
+            "body": "Check the fit and feel before we pack up."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "Before we arrive",
+        "items": [
+          {
+            "title": "Do I need a bike stand?",
+            "body": "No. We bring the stand and tools."
+          },
+          {
+            "title": "What if I need parts?",
+            "body": "We’ll discuss the options before replacing anything."
+          }
+        ]
+      }
+    ],
+    "art": "wheelhouse-hero.webp",
+    "alt": "An orange step-through bicycle with a leafy basket beside the coast."
+  },
+  {
+    "kind": "offer",
+    "slug": "services",
+    "title": "A tune-up, a repair or a fresh start?",
+    "intro": "Tell us what you notice as you ride. We’ll talk through the work before picking up a tool.",
+    "nav": "Services",
+    "eyebrow": "At your doorstep",
+    "body": [
+      "For a tune-up we check brake feel, shifting and the chain. For a flat, we inspect the tyre and tube together to find the cause.",
+      "For a boxed bike, leave the parts and instructions together. We’ll assemble it, set the saddle height and check the fit with you."
+    ]
+  },
+  {
+    "kind": "page",
+    "slug": "about",
+    "title": "A neighbourhood workshop on wheels.",
+    "intro": "A bike with a flat is hard to get to a bike shop. That’s why our workshop comes to you.",
+    "nav": "About us",
+    "eyebrow": "Our story",
+    "body": [
+      "Our patch is East Singapore. We like everyday bikes, clear explanations and a short test ride together."
+    ]
+  },
+  {
+    "kind": "listing",
+    "slug": "notes",
+    "title": "Ride notes",
+    "intro": "Small things to notice between visits.",
+    "nav": "Ride notes",
+    "body": []
+  },
+  {
+    "kind": "article",
+    "slug": "click",
+    "title": "Where’s that click coming from?",
+    "intro": "A sound is easier to describe when you know its rhythm.",
+    "eyebrow": "Ride notes",
+    "body": [
+      "Think back to your last ride. Did the click happen on every pedal stroke, or once each time the wheel went round?",
+      "Mention whether it changed when you stopped pedalling. That detail gives the mechanic a place to start."
+    ]
+  },
+  {
+    "kind": "contact",
+    "slug": "visit",
+    "title": "Book a visit",
+    "intro": "Choose a day and tell us what your bike needs.",
+    "eyebrow": "East Singapore",
+    "body": []
+  },
+  {
+    "kind": "privacy",
+    "slug": "privacy",
+    "title": "Privacy information",
+    "intro": "This demonstration has no approved policy. Its practice form runs in your browser and sends nothing.",
+    "body": []
+  }
+]

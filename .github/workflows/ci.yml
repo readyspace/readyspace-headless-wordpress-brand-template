@@ -1,0 +1,60 @@
+name: Starter validation
+on:
+  pull_request:
+    branches: [staging, main]
+  push:
+    branches: [staging, main]
+permissions:
+  contents: read
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        environment: [staging, production]
+    env:
+      SITE_ENV: ${{ matrix.environment }}
+      SMOKE_ENV: ${{ matrix.environment }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Check locked dependencies for high and critical advisories
+        if: matrix.environment == 'staging'
+        run: npm audit --audit-level=high
+      - run: npm run typecheck
+      - name: Test frontend, migration register, reviewer gate and directory probe
+        run: npm test
+      - run: npm run verify:build
+      - name: Verify both profiles in Chrome
+        if: matrix.environment == 'staging'
+        run: npm run browser
+      - name: Validate deployment syntax
+        run: |
+          bash -n scripts/deploy.sh
+          bash -n scripts/rollback.sh
+          node --check app.js
+  wordpress-directory:
+    strategy:
+      matrix:
+        brand: [wheelhouse, foldline]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - name: Generate and lint the WordPress.org bridge fixture
+        run: |
+          node scripts/directory-blueprint.mjs ${{ matrix.brand }} > "$RUNNER_TEMP/directory.json"
+          node scripts/lint-blueprint.mjs "$RUNNER_TEMP/directory.json"
+      - name: Verify frontend queries against the WordPress.org bridge in disposable WordPress
+        run: |
+          npx --yes @wp-playground/cli@3.1.51 run-blueprint \
+            --blueprint="$RUNNER_TEMP/directory.json" --site-url=https://cms.example.com --wp=6.8.3 --php=8.3

@@ -1,0 +1,57 @@
+{
+  "name": "readyspace-headless-wordpress-brand-template",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0 <25"
+  },
+  "main": "app.js",
+  "scripts": {
+    "dev": "npm run preview --",
+    "build": "next build --webpack",
+    "start": "node app.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --conditions=react-server --import tsx --test tests/*.test.ts tests/*.test.mjs",
+    "check": "npm run typecheck && npm test",
+    "audit:urls": "node scripts/audit-urls.mjs",
+    "check:cms": "node scripts/check-directory.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "check:directory": "node scripts/check-directory.mjs",
+    "preview": "node scripts/brand.mjs preview",
+    "validate": "node scripts/brand.mjs validate",
+    "schema": "node scripts/brand.mjs schema",
+    "verify:build": "node scripts/verify-build.mjs",
+    "browser": "node scripts/browser.mjs",
+    "seed": "node scripts/export.mjs",
+    "plan": "node scripts/brand.mjs plan"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "6.0.1",
+    "@fontsource-variable/fraunces": "6.0.2",
+    "@fontsource-variable/space-grotesk": "6.0.1",
+    "entities": "8.1.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "sanitize-html": "2.19.0",
+    "server-only": "0.0.1",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@types/node": "22.20.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/sanitize-html": "2.16.2",
+    "htmlparser2": "12.0.0",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  }
+}

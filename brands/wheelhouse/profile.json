@@ -1,0 +1,60 @@
+{
+  "sample": true,
+  "locales": [
+    "en-SG"
+  ],
+  "approvals": {
+    "identity": "proposed",
+    "copy": "proposed",
+    "assets": "proposed",
+    "privacy": "missing",
+    "destination": "proposed"
+  },
+  "rights": "Original artwork for this fictional brief under the template MIT license. Bundled Fontsource families under OFL.",
+  "privacy": "/privacy/",
+  "name": "Wheelhouse",
+  "path": "new",
+  "positioning": "A mobile bike workshop that comes to your door.",
+  "audience": "Everyday riders with little time for a trip to the workshop",
+  "market": "East Singapore",
+  "voice": "Warm, direct and free of workshop jargon.",
+  "offers": [
+    "Home tune-up",
+    "Puncture repair",
+    "Bike assembly"
+  ],
+  "differentiators": [
+    "Repairs at your doorstep",
+    "Talk through the work before it starts"
+  ],
+  "publicContact": {
+    "email": "ride@wheelhouse.example"
+  },
+  "cta": {
+    "action": "booking",
+    "label": "Book a visit",
+    "href": "/visit/"
+  },
+  "style": {
+    "composition": "split",
+    "heading": "serif",
+    "paper": "#FFF9EC",
+    "ink": "#103F34",
+    "accent": "#FFB344",
+    "onAccent": "#173B30",
+    "surface": "#E2EEDB",
+    "round": 42
+  },
+  "modules": [
+    "offers",
+    "process",
+    "faq"
+  ],
+  "assets": {
+    "logo": "wheelhouse-logo.png",
+    "inverse": "wheelhouse-inverse.png",
+    "touch": "wheelhouse-touch.png",
+    "social": "wheelhouse-social.png",
+    "icon": "wheelhouse-icon.png"
+  }
+}

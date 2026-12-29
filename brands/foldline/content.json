@@ -1,0 +1,111 @@
+[
+  {
+    "kind": "home",
+    "slug": "home",
+    "title": "Where does the work stall?",
+    "intro": "We help manufacturers trace delays between teams and redesign the handovers that slow production.",
+    "eyebrow": "Operations design  /  Asia Pacific",
+    "body": [],
+    "sections": [
+      {
+        "type": "process",
+        "title": "Follow one order.",
+        "items": [
+          {
+            "title": "Trace",
+            "body": "Map the route from the accepted order to the factory floor."
+          },
+          {
+            "title": "Isolate",
+            "body": "Locate the decision that waits for missing information."
+          },
+          {
+            "title": "Redesign",
+            "body": "Test a revised handover with the people doing the work."
+          }
+        ]
+      },
+      {
+        "type": "offers",
+        "title": "Engagements",
+        "items": [
+          {
+            "title": "Handover assessment",
+            "body": "Review one order with the people responsible for each step.",
+            "link": {
+              "label": "Examine the method",
+              "href": "/approach/"
+            }
+          },
+          {
+            "title": "Process design",
+            "body": "Specify the inputs, decisions and ownership for one transfer.",
+            "link": {
+              "label": "View the scope",
+              "href": "/approach/"
+            }
+          }
+        ]
+      }
+    ],
+    "art": "foldline-hero.webp",
+    "alt": "Exploded technical drawing of three offset blue plates linked by mint guide lines."
+  },
+  {
+    "kind": "offer",
+    "slug": "approach",
+    "title": "Start with a delayed order.",
+    "intro": "Bring the production plan, the order history and the people who handled the transfer.",
+    "nav": "Approach",
+    "eyebrow": "Advisory services",
+    "body": [
+      "An assessment reconstructs the sequence and records what each team knew at the moment of transfer.",
+      "A design engagement takes one recurring delay and tests an alternative decision rule on a limited run. The output is a handover specification for the operating team."
+    ]
+  },
+  {
+    "kind": "listing",
+    "slug": "insights",
+    "title": "Field notes",
+    "intro": "Questions for leaders examining production flow.",
+    "nav": "Insights",
+    "body": []
+  },
+  {
+    "kind": "article",
+    "slug": "queue",
+    "title": "Measure the queue between teams.",
+    "intro": "A completed task can sit untouched before the next team accepts it.",
+    "eyebrow": "Field notes",
+    "body": [
+      "Compare the completion timestamp with the time work actually resumes. Separate scheduled holds from time spent clarifying inputs.",
+      "Ask who could resolve the most frequent clarification and when they first had the answer."
+    ]
+  },
+  {
+    "kind": "page",
+    "slug": "firm",
+    "title": "About Foldline",
+    "intro": "We design handovers for manufacturing teams working across sites and functions.",
+    "nav": "Firm",
+    "eyebrow": "Our focus",
+    "body": [
+      "We work with operators, planners and managers to define where responsibility changes hands and which decisions need to travel with an order."
+    ]
+  },
+  {
+    "kind": "contact",
+    "slug": "consultation",
+    "title": "Request a consultation",
+    "intro": "Describe the handover you want to investigate and the decision it affects.",
+    "eyebrow": "Discuss a project",
+    "body": []
+  },
+  {
+    "kind": "privacy",
+    "slug": "privacy",
+    "title": "Privacy information",
+    "intro": "This demonstration has no approved policy. Its practice form runs in your browser and sends nothing.",
+    "body": []
+  }
+]

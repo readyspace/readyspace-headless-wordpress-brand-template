@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "sample": {
+      "type": "boolean"
+    },
+    "path": {
+      "type": "string",
+      "enum": [
+        "new",
+        "established"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "positioning": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "audience": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "market": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "differentiators": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      }
+    },
+    "voice": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "offers": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      }
+    },
+    "locales": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2,3}(-[A-Za-z]{2,8})*$"
+      }
+    },
+    "publicContact": {
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "pattern": "^(?:[A-Za-z0-9_'+\\-]+\\.)*[A-Za-z0-9_'+\\-]*[A-Za-z0-9_+-]@(?:[A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$"
+        },
+        "phone": {
+          "type": "string",
+          "pattern": "^\\+[\\d ]+$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "cta": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "booking",
+            "consultation",
+            "enquiry",
+            "purchase",
+            "subscribe"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "href": {
+          "type": "string",
+          "pattern": "^(\\/(?:[a-z0-9-]+\\/)*|https:\\/\\/[a-z0-9.-]+(?:\\/[^\\s\\\\]*)?)$"
+        }
+      },
+      "required": [
+        "action",
+        "label",
+        "href"
+      ],
+      "additionalProperties": false
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "composition": {
+          "type": "string",
+          "enum": [
+            "split",
+            "panorama"
+          ]
+        },
+        "heading": {
+          "type": "string",
+          "enum": [
+            "serif",
+            "grotesk",
+            "system"
+          ]
+        },
+        "paper": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        },
+        "ink": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        },
+        "onAccent": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        },
+        "surface": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        },
+        "round": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 60
+        }
+      },
+      "required": [
+        "composition",
+        "heading",
+        "paper",
+        "ink",
+        "accent",
+        "onAccent",
+        "surface",
+        "round"
+      ],
+      "additionalProperties": false
+    },
+    "assets": {
+      "type": "object",
+      "properties": {
+        "logo": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]+\\.(png|webp|jpg)$"
+        },
+        "inverse": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]+\\.(png|webp|jpg)$"
+        },
+        "icon": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]+\\.(png|webp|jpg)$"
+        },
+        "touch": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]+\\.(png|webp|jpg)$"
+        },
+        "social": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]+\\.(png|webp|jpg)$"
+        }
+      },
+      "required": [
+        "icon",
+        "touch",
+        "social"
+      ],
+      "additionalProperties": false
+    },
+    "rights": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "approvals": {
+      "type": "object",
+      "properties": {
+        "identity": {
+          "type": "string",
+          "enum": [
+            "proposed",
+            "approved",
+            "missing"
+          ]
+        },
+        "copy": {
+          "type": "string",
+          "enum": [
+            "proposed",
+            "approved",
+            "missing"
+          ]
+        },
+        "assets": {
+          "type": "string",
+          "enum": [
+            "proposed",
+            "approved",
+            "missing"
+          ]
+        },
+        "privacy": {
+          "type": "string",
+          "enum": [
+            "proposed",
+            "approved",
+            "missing"
+          ]
+        },
+        "destination": {
+          "type": "string",
+          "enum": [
+            "proposed",
+            "approved",
+            "missing"
+          ]
+        }
+      },
+      "required": [
+        "identity",
+        "copy",
+        "assets",
+        "privacy",
+        "destination"
+      ],
+      "additionalProperties": false
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "offers",
+          "process",
+          "team",
+          "locations",
+          "cases",
+          "pricing",
+          "events",
+          "faq",
+          "bookings",
+          "newsletter"
+        ]
+      }
+    },
+    "privacy": {
+      "type": "string",
+      "pattern": "^(\\/(?:[a-z0-9-]+\\/)*|https:\\/\\/[a-z0-9.-]+(?:\\/[^\\s\\\\]*)?)$"
+    }
+  },
+  "required": [
+    "sample",
+    "path",
+    "name",
+    "positioning",
+    "audience",
+    "market",
+    "differentiators",
+    "voice",
+    "offers",
+    "locales",
+    "publicContact",
+    "cta",
+    "style",
+    "assets",
+    "rights",
+    "approvals",
+    "modules"
+  ],
+  "additionalProperties": false
+}
